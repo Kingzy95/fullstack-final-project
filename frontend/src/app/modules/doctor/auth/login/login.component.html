@@ -1,0 +1,2 @@
+<app-form (onLogin)="onLogin($event)" *ngIf="loginData.id === 0"></app-form>
+<app-authenticator [loginData]="loginData" (authSuccess)="onAuthSuccess()" *ngIf="loginData.id !== 0"></app-authenticator>

@@ -1,0 +1,223 @@
+<app-navbar></app-navbar>
+
+<div class="px-4 mt-5 mx-auto sm:max-w-xl overflow-hidden bg-white md:max-w-full lg:max-w-screen-xl md:px-24 lg:px-8 lg:py-10 shadow-lg ring-1 ring-gray-900/5">
+
+  <div class="">
+    <div class="row sm:flex sm:justify-between">
+      <div class="flex">
+        <div class="w-[7rem] md:mt-6 mt-6 sm:mt-0 sm:w-40">
+          <img
+            src="https://doccure.dreamguystech.com/react/template/static/media/doctor-thumb-02.bc4e8d916b11472fc805.jpg"
+            alt=""
+            class="w-full"
+          >
+        </div>
+        <div>
+          <h1 class="mt-6 md:mt-6 lg:mt-6 xl:mt-6 ml-2.5 text-xl text-blue-900 font-bold">Dr {{nom}}</h1>
+          <p class="pt-2 ml-2.5">{{specialite}}</p>
+        </div>
+      </div>
+      <nz-divider class="block sm:hidden"></nz-divider>
+      <div class="pt-5 pb-5 row text-center sm:text-base">
+        <p class="flex justify-start sm:justify-normal">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6" style="height: 18px">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+            <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+          </svg>
+          <span class="ml-2">{{ville}}, France</span>
+        </p>
+        <p class="flex justify-start sm:justify-normal pt-3">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6" style="height: 18px">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M6.633 10.5c.806 0 1.533-.446 2.031-1.08a9.041 9.041 0 012.861-2.4c.723-.384 1.35-.956 1.653-1.715a4.498 4.498 0 00.322-1.672V3a.75.75 0 01.75-.75A2.25 2.25 0 0116.5 4.5c0 1.152-.26 2.243-.723 3.218-.266.558.107 1.282.725 1.282h3.126c1.026 0 1.945.694 2.054 1.715.045.422.068.85.068 1.285a11.95 11.95 0 01-2.649 7.521c-.388.482-.987.729-1.605.729H13.48c-.483 0-.964-.078-1.423-.23l-3.114-1.04a4.501 4.501 0 00-1.423-.23H5.904M14.25 9h2.25M5.904 18.75c.083.205.173.405.27.602.197.4-.078.898-.523.898h-.908c-.889 0-1.713-.518-1.972-1.368a12 12 0 01-.521-3.507c0-1.553.295-3.036.831-4.398C3.387 10.203 4.167 9.75 5 9.75h1.053c.472 0 .745.556.5.96a8.958 8.958 0 00-1.302 4.665c0 1.194.232 2.333.654 3.375z" />
+          </svg>
+          <span class="ml-2">98% (252 votes)</span>
+        </p>
+        <p class="flex justify-start sm:justify-normal pt-3">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6" style="height: 18px">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M2.25 18.75a60.07 60.07 0 0115.797 2.101c.727.198 1.453-.342 1.453-1.096V18.75M3.75 4.5v.75A.75.75 0 013 6h-.75m0 0v-.375c0-.621.504-1.125 1.125-1.125H20.25M2.25 6v9m18-10.5v.75c0 .414.336.75.75.75h.75m-1.5-1.5h.375c.621 0 1.125.504 1.125 1.125v9.75c0 .621-.504 1.125-1.125 1.125h-.375m1.5-1.5H21a.75.75 0 00-.75.75v.75m0 0H3.75m0 0h-.375a1.125 1.125 0 01-1.125-1.125V15m1.5 1.5v-.75A.75.75 0 003 15h-.75M15 10.5a3 3 0 11-6 0 3 3 0 016 0zm3 0h.008v.008H18V10.5zm-12 0h.008v.008H6V10.5z" />
+          </svg>
+          <span class="ml-2 mr-2 text-blue-900 font-bold">15.000 XFA</span>
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="w-6 h-6" style="height: 18px">
+            <path strokeLinecap="round" strokeLinejoin="round" d="M11.25 11.25l.041-.02a.75.75 0 011.063.852l-.708 2.836a.75.75 0 001.063.853l.041-.021M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-9-3.75h.008v.008H12V8.25z" />
+          </svg>
+        </p>
+        <button
+          class="bg-blue-900 mt-2 w-full sm:text-xs py-3 px-10 sm:mt-3 sm:py-3 sm:px-6 text-white font-bold rounded-xl"
+        >
+          PRENDRE RENDEZ-VOUS
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <div class="hidden sm:block mb-4 border-b border-gray-200 dark:border-gray-700">
+    <ul class="row sm:flex sm:flex-wrap -mb-px text-sm font-medium text-center" id="myTab" data-tabs-toggle="#myTabContent" role="tablist">
+      <li class="mr-2" role="presentation">
+        <button class="inline-block p-4 border-b-2 rounded-t-lg" id="profile-tab" data-tabs-target="#profile" type="button" role="tab" aria-controls="profile" aria-selected="false">Tarifs</button>
+      </li>
+      <li class="mr-2" role="presentation">
+        <button class="inline-block p-4 border-b-2 rounded-t-lg" id="dashboard-tab" data-tabs-target="#dashboard" type="button" role="tab" aria-controls="dashboard" aria-selected="false">Cartes</button>
+      </li>
+      <li class="mr-2" role="presentation">
+        <button class="inline-block p-4 border-b-2 rounded-t-lg" id="settings-tab" data-tabs-target="#settings" type="button" role="tab" aria-controls="settings" aria-selected="false">Présentation</button>
+      </li>
+      <li role="presentation">
+        <button class="inline-block p-4 border-b-2 rounded-t-lg" id="contacts-tab" data-tabs-target="#contacts" type="button" role="tab" aria-controls="contacts" aria-selected="false">Horaires</button>
+      </li>
+    </ul>
+  </div>
+  <div id="myTabContent" class="hidden sm:block">
+    <div class="flex justify-between">
+      <div class="" style="width: 64%">
+        <div class="hidden p-4 rounded-lg bg-gray-50 dark:bg-gray-800" id="profile" role="tabpanel" aria-labelledby="profile-tab">
+          <div>
+            <p>
+              <span class="font-bold">Tarifs</span>
+            </p>
+            <nz-divider></nz-divider>
+            <p>Ces honoraires vous sont communiqués à titre indicatif par le praticien. Ils peuvent varier selon le type de soins finalement réalisés en cabinet, le nombre de consultations et les actes additionnels nécessaires. En cas de dépassement des tarifs, le praticien doit en avertir préalablement le patient. </p>
+          </div>
+        </div>
+        <div class="hidden p-4 rounded-lg bg-gray-50 dark:bg-gray-800" id="dashboard" role="tabpanel" aria-labelledby="dashboard-tab">
+          <div>
+            <p>
+              <span class="font-bold">Cartes et informations d'accès</span>
+            </p>
+            <nz-divider></nz-divider>
+            <p class="text-blue-900 font-medium">Cabinet dentaire et d'orthodontie de Lyon</p>
+          </div>
+        </div>
+        <div class="hidden p-4 rounded-lg bg-gray-50 dark:bg-gray-800" id="settings" role="tabpanel" aria-labelledby="settings-tab">
+          <div>
+            <p>
+              <span class="font-bold">Présentations</span>
+            </p>
+            <nz-divider></nz-divider>
+            <p class="">Le chirurgien-dentiste, aussi appelé dentiste, prend en charge les problèmes bucco-dentaires. Ce spécialiste de la dentition s'occupe aussi bien des dents, des gencives et des nerfs que des maxillaires. Les patients peuvent notamment le consulter pour un détartrage, le soin d'une carie, le soulagement de gencives irritées ou encore pour la réparation d'une dent abîmée.</p>
+            <nz-divider></nz-divider>
+            <p class="font-bold">Langues parlées</p>
+            <p>Français, Anglais</p>
+            <nz-divider></nz-divider>
+            <p class="mb-5">
+              <span class="font-bold">Formations</span>
+            </p>
+            <nz-timeline>
+              <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+              <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+              <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+              <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+            </nz-timeline>
+          </div>
+        </div>
+        <div class="hidden p-4 rounded-lg bg-gray-50 dark:bg-gray-800" id="contacts" role="tabpanel" aria-labelledby="contacts-tab">
+          <div>
+            <p>
+              <span class="font-bold">Horaires et contacts</span>
+            </p>
+            <nz-divider></nz-divider>
+            <p class="font-medium mb-3">Horaires d'ouverture</p>
+            <div class="flex justify-between mb-2">
+              <p>Lundi :</p>
+              <p>09h00 - 12h30, 14h00-19h00</p>
+            </div>
+            <div class="flex justify-between mb-2">
+              <p>Mardi :</p>
+              <p>09h00 - 12h30, 14h00-19h00</p>
+            </div>
+            <div class="flex justify-between mb-2">
+              <p>Mercredi :</p>
+              <p>09h00 - 12h30, 14h00-19h00</p>
+            </div>
+            <div class="flex justify-between mb-2">
+              <p>Jeudi :</p>
+              <p>09h00 - 12h30, 14h00-19h00</p>
+            </div>
+            <div class="flex justify-between mb-2">
+              <p>Vendredi :</p>
+              <p>09h00 - 12h30, 14h00-19h00</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="" style="width: 35%; height: 22.5rem;">
+        <img src="https://media.wired.com/photos/59269cd37034dc5f91bec0f1/master/w_2560%2Cc_limit/GoogleMapTA.jpg" class="rounded-lg bg-gray-50 dark:bg-gray-800 h-full"/>
+      </div>
+    </div>
+  </div>
+
+  <div class="block sm:hidden mb-4 border-b border-gray-200 dark:border-gray-700">
+    <!-- Ici, vous pouvez avoir une version simplifiée de vos tabs pour le mode mobile, ou rien du tout si vous ne voulez pas de navigation par tabs en mode mobile -->
+    <div class="block sm:hidden p-4 rounded-lg bg-gray-50 dark:bg-gray-800" role="tabpanel" aria-labelledby="profile-tab">
+      <div>
+        <p>
+          <span class="font-bold">Tarifs</span>
+        </p>
+        <nz-divider></nz-divider>
+        <p>Ces honoraires vous sont communiqués à titre indicatif par le praticien. Ils peuvent varier selon le type de soins finalement réalisés en cabinet, le nombre de consultations et les actes additionnels nécessaires. En cas de dépassement des tarifs, le praticien doit en avertir préalablement le patient. </p>
+      </div>
+    </div>
+
+    <div class="block sm:hidden p-4 mt-5 rounded-lg bg-gray-50 dark:bg-gray-800"  role="tabpanel" aria-labelledby="dashboard-tab">
+      <div>
+        <p>
+          <span class="font-bold">Cartes et informations d'accès</span>
+        </p>
+        <nz-divider></nz-divider>
+        <p class="text-blue-900 font-medium">Cabinet dentaire et d'orthodontie de Lyon</p>
+      </div>
+    </div>
+
+    <div class="block sm:hidden p-4 mt-5 rounded-lg bg-gray-50 dark:bg-gray-800"  role="tabpanel" aria-labelledby="settings-tab">
+      <div>
+        <p>
+          <span class="font-bold">Présentations</span>
+        </p>
+        <nz-divider></nz-divider>
+        <p class="">Le chirurgien-dentiste, aussi appelé dentiste, prend en charge les problèmes bucco-dentaires. Ce spécialiste de la dentition s'occupe aussi bien des dents, des gencives et des nerfs que des maxillaires. Les patients peuvent notamment le consulter pour un détartrage, le soin d'une carie, le soulagement de gencives irritées ou encore pour la réparation d'une dent abîmée.</p>
+        <nz-divider></nz-divider>
+        <p class="font-bold">Langues parlées</p>
+        <p>Français, Anglais</p>
+        <nz-divider></nz-divider>
+        <p class="mb-5">
+          <span class="font-bold">Formations</span>
+        </p>
+        <nz-timeline>
+          <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+          <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+          <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+          <nz-timeline-item>Diplomé de l'ecole de medecin en 2021</nz-timeline-item>
+        </nz-timeline>
+      </div>
+    </div>
+
+    <div class="block sm:hidden p-4 mt-5 rounded-lg bg-gray-50 dark:bg-gray-800"  role="tabpanel" aria-labelledby="contacts-tab">
+      <div>
+        <p>
+          <span class="font-bold">Horaires et contacts</span>
+        </p>
+        <nz-divider></nz-divider>
+        <p class="font-medium mb-3">Horaires d'ouverture</p>
+        <div class="flex justify-between mb-2">
+          <p>Lundi :</p>
+          <p>09h00 - 12h30, 14h00-19h00</p>
+        </div>
+        <div class="flex justify-between mb-2">
+          <p>Mardi :</p>
+          <p>09h00 - 12h30, 14h00-19h00</p>
+        </div>
+        <div class="flex justify-between mb-2">
+          <p>Mercredi :</p>
+          <p>09h00 - 12h30, 14h00-19h00</p>
+        </div>
+        <div class="flex justify-between mb-2">
+          <p>Jeudi :</p>
+          <p>09h00 - 12h30, 14h00-19h00</p>
+        </div>
+        <div class="flex justify-between mb-2">
+          <p>Vendredi :</p>
+          <p>09h00 - 12h30, 14h00-19h00</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
